@@ -1,11 +1,11 @@
-# 🚦 Smart Traffic Accident Prediction System
+#  Smart Traffic Accident Prediction System
 
 ## 📌 Domain
 Smart Transportation | Machine Learning | Public Safety
 
 ---
 
-## 📖 Project Overview
+##  Project Overview
 
 Road accidents are a major public safety concern worldwide. This project aims to develop a **Smart Traffic Accident Prediction System** 
 that predicts high-risk accident zones and time periods using Machine Learning techniques.
